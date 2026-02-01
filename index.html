@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Will You Be My Valentine? 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+   body {
+    margin: 0;
+    height: 100vh;
+    background:
+        linear-gradient(
+            rgba(255, 183, 77, 0.25),
+            rgba(255, 94, 98, 0.25)
+        ),
+        url("https://images.pexels.com/photos/33118451/pexels-photo-33118451/free-photo-of-sunset-over-a-vibrant-sunflower-field-in-milan.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1")
+        no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+    .card {
+        background: rgba(255, 255, 255, 0.9);
+        padding: 40px 50px;
+        border-radius: 25px;
+        text-align: center;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        max-width: 500px;
+    }
+
+    h1 {
+        font-family: 'Pacifico', cursive;
+        font-size: 3rem;
+        color: #ff5fa2;
+        margin-bottom: 10px;
+    }
+
+    p {
+        font-size: 1.2rem;
+        color: #555;
+        margin-bottom: 30px;
+    }
+
+    .buttons {
+        position: relative;
+        height: 120px;
+    }
+
+    button {
+        border: none;
+        cursor: pointer;
+        border-radius: 50px;
+        transition: all 0.3s ease;
+    }
+
+    #yes {
+        background: #facb4b;
+        color: white;
+        font-size: 1.5rem;
+        padding: 20px 45px;
+        box-shadow: 0 10px 20px rgba(255,105,180,0.5);
+    }
+
+    #yes:hover {
+        transform: scale(1.1);
+        background: #ff4fa0;
+    }
+
+    #no {
+        background: #ddd;
+        color: #555;
+        font-size: 1rem;
+        padding: 12px 25px;
+        position: absolute;
+        right: 10%;
+        top: 60px;
+    }
+
+    .reveal {
+        display: none;
+        margin-top: 30px;
+        animation: fadeIn 1.2s ease forwards;
+    }
+
+    .reveal img {
+        width: 100%;
+        border-radius: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .love-text {
+        font-family: 'Pacifico', cursive;
+        font-size: 1.4rem;
+        color: #ff5fa2;
+        line-height: 1.6;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: scale(0.95); }
+        to { opacity: 1; transform: scale(1); }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Hey Love 💕</h1>
+    <p>Will you be my Valentine? 🌻</p>
+
+    <div class="buttons">
+        <button id="yes">YES 💖</button>
+        <button id="no">No 😢</button>
+    </div>
+
+    <div class="reveal" id="reveal">
+        <img src="https://i.pinimg.com/736x/57/a1/0b/57a10bce18c47e64fcb4e6fca5fb752e.jpg">
+        <div class="love-text">
+            The love I have for you grows stronger with every single day,<br>
+            with every single Valentine.<br><br>
+
+            I want you to be my Valentine not just today,<br>
+            but every year, for the rest of my life.<br><br>
+
+            I have never loved anyone the way I love you.<br>
+            And I never will.<br><br>
+
+            You are my Valentine — now and forever.<br><br>
+
+            <strong>I love you, Piddi ♥️</strong>
+        </div>
+    </div>
+</div>
+
+<script>
+    const noBtn = document.getElementById("no");
+
+    noBtn.addEventListener("mouseover", () => {
+        const x = Math.random() * 250 - 125;
+        const y = Math.random() * 120 - 60;
+        noBtn.style.transform = `translate(${x}px, ${y}px)`;
+    });
+
+    document.getElementById("yes").addEventListener("click", () => {
+        document.getElementById("reveal").style.display = "block";
+    });
+</script>
+
+</body>
+</html>
